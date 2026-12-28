@@ -1,0 +1,62 @@
+:root{--bg:#f3f8f7;--card:#fff;--ink:#12303a;--muted:#4d6870;--teal:#0b7a75;--sun:#ffc145;--line:#cfe0de;--deep:#0d2b36;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1d24;--card:#122b34;--ink:#e8f4f2;--muted:#a6c1c4;--teal:#4fd1c5;--line:#24454f;--deep:#06141a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1d24;--card:#122b34;--ink:#e8f4f2;--muted:#a6c1c4;--teal:#4fd1c5;--line:#24454f;--deep:#06141a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 Figtree,system-ui,sans-serif}
+.wrap{max-width:66rem;margin:auto;padding:0 1.4rem}
+h1,h2,h3,.logo{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+a{color:inherit}a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;padding-top:1.2rem;padding-bottom:1.2rem}
+.logo{font-weight:800;font-size:1.4rem}
+nav div{display:flex;flex-wrap:wrap;gap:1.2rem}nav div a{text-decoration:none;font-weight:600}nav div a:hover{color:var(--teal)}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:3rem;align-items:center;padding-top:3.5rem;padding-bottom:5rem}
+h1{font-size:clamp(3rem,8vw,5.6rem);font-weight:800;letter-spacing:-.03em;margin-bottom:1.2rem}
+.hero p{color:var(--muted);max-width:32rem;font-size:1.15rem}
+.btn{display:inline-block;margin-top:1.8rem;background:var(--sun);color:#12303a;font-weight:600;text-decoration:none;padding:.8rem 1.6rem;border-radius:999px}
+.code{background:var(--deep);color:#e8f4f2;border-radius:1.2rem;box-shadow:.9rem .9rem 0 var(--sun);overflow-x:auto}
+.code header{padding:.7rem 1.2rem;border-bottom:1px solid #2b4a54;font-size:.9rem;color:#a6c1c4}
+pre{padding:1.3rem;font:.86rem/1.9 ui-monospace,Consolas,monospace}
+pre b{color:#ffc145;font-weight:400}pre i{color:#6fe0d4;font-style:normal}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.4rem}
+.split{display:grid;grid-template-columns:1fr 2fr;gap:2rem}
+.edu{background:var(--card);border-left:.5rem solid var(--teal);border-radius:0 1rem 1rem 0;padding:1.6rem}
+.edu h3{font-size:1.5rem;margin-bottom:.4rem}.muted{color:var(--muted)}
+.row{display:grid;grid-template-columns:14rem 1fr;gap:1rem;padding:1.2rem 0;border-bottom:1px solid var(--line)}
+.row h3{color:var(--teal);font-size:1.3rem}
+ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);counter-reset:s;gap:1.5rem}
+ol li{counter-increment:s;border-top:.3rem solid var(--sun);padding-top:1rem}
+ol li::before{content:counter(s);font:800 2.4rem "Bricolage Grotesque",sans-serif;color:var(--teal)}
+footer{background:var(--deep);color:#e8f4f2;padding:3.5rem 0 2rem;margin-top:2rem}
+footer p{margin-bottom:.8rem}footer small{color:#a6c1c4}
+@media (max-width:760px){.hero,.split,.row,ol{grid-template-columns:1fr}.hero{padding-top:1.5rem}.row{gap:.3rem}}
+:root{--bg:#fbf7fc;--card:#fff;--ink:#35294a;--muted:#695d7d;--teal:#7556b8;--sun:#ffc9d6;--line:#ebdff2;--deep:#3b2d5c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1525;--card:#271f37;--ink:#f3edfa;--muted:#c2b6d4;--teal:#c3a9f5;--line:#3d3252;--deep:#120e1c}}
+:root[data-theme="dark"]{--bg:#1a1525;--card:#271f37;--ink:#f3edfa;--muted:#c2b6d4;--teal:#c3a9f5;--line:#3d3252;--deep:#120e1c}
+body{background:radial-gradient(circle at 90% 0,rgba(255,170,195,.28),transparent 32rem),radial-gradient(circle at 0 25%,rgba(165,135,235,.2),transparent 34rem),var(--bg)}
+.btn{color:#35294a;box-shadow:0 .7rem 1.6rem rgba(231,120,155,.35);transition:transform .2s}.btn:hover{transform:translateY(-3px)}
+.code{border-radius:2rem;box-shadow:0 1.5rem 3.5rem rgba(117,86,184,.32)}.code header{border-color:#56477a;color:#d5c9ea}
+pre b{color:#ffc9d6}pre i{color:#c9eee0}
+section{border-top:0;padding:2.4rem;margin-bottom:1.5rem;background:var(--card);border-radius:2rem;box-shadow:0 1rem 3rem rgba(117,86,184,.1)}
+.edu{background:var(--bg);border-left:0;border-radius:1.4rem}
+.row:last-child{border-bottom:0}
+ol li{border:0;background:var(--bg);border-radius:1.4rem;padding:1.4rem}
+footer{border-radius:2.5rem 2.5rem 0 0;text-align:center}footer small{color:#d5c9ea}
+@media (max-width:760px){section{padding:1.5rem}}
+.photo{width:11rem;height:11rem;border-radius:50%;margin-bottom:1.5rem;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,#ffc9d6,#c9b5f5);border:.45rem solid var(--card);box-shadow:0 0 0 .2rem var(--sun),0 1rem 2.5rem rgba(117,86,184,.28);font:800 3.2rem "Bricolage Grotesque",sans-serif;color:#35294a}
+.photo img{width:100%;height:100%;object-fit:cover}
+body{background:radial-gradient(circle at 90% 0,rgba(255,120,160,.4),transparent 34rem),radial-gradient(circle at 0 30%,rgba(140,110,255,.3),transparent 36rem),radial-gradient(circle at 100% 65%,rgba(50,205,190,.3),transparent 34rem),radial-gradient(circle at 0 95%,rgba(255,190,60,.3),transparent 32rem),var(--bg)}
+h1{background:linear-gradient(90deg,#7c4dde,#d93f7e,#d96a1c);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.1em}
+.btn{background:linear-gradient(90deg,#ff9ebb,#ffc75f)}
+.photo{background:linear-gradient(135deg,#ff9ebb,#b69cff,#7fe0d0)}
+#about{border-top:.5rem solid #ff7fa8}#education{border-top:.5rem solid #8b6cf0}#interests{border-top:.5rem solid #2fc4b2}#goals{border-top:.5rem solid #ffb02e}
+.row h3{justify-self:start;align-self:start;padding:.5rem 1rem;border-radius:999px;font-size:1.1rem;color:#2e2244;background:#ffd3e0}
+.row:nth-of-type(2) h3{background:#dccfff}.row:nth-of-type(3) h3{background:#c3f0e8}
+ol li:nth-child(1){background:#ffe0ea}ol li:nth-child(2){background:#e6dcff}ol li:nth-child(3){background:#d3f4ed}
+ol li,ol li::before{color:#35294a}
+footer{background:linear-gradient(120deg,#5b3aa8,#a8356f)}footer small{color:#fff}
+.photo{width:14rem;height:14rem}
+#theme{font:600 .9rem Figtree,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:999px;padding:.2rem .9rem;cursor:pointer}
+#theme:focus-visible{outline:3px solid var(--sun)}
